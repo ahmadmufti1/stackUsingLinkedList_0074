@@ -128,6 +128,12 @@ int main()
                     cout << "Stack is empty. No top value" << endl;
                 }
                 break;
+            //case 4 untuk keluar dari program, menampilkan pesan bahwa program akan keluar dan menghentikan loop
+            case 4:
+                cout << "Exiting program." << endl;
+                break;
+            default:
+                cout << "Invalid choice. Try again." << endl;
         }
         cout << endl;
     }
