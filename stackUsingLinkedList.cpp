@@ -69,4 +69,10 @@ class Stack {
             cout << endl;
         }
     }
+
+    //deklarasi fungsi isEmpty dengan tipe data boolean
+    bool isEmpty()
+    {
+        return top == NULL;
+    }
 };
