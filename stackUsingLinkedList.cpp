@@ -102,8 +102,15 @@ int main()
         //menggunakan switch case dengan untuk mengeksekusi operasi stack berdasarkan pilihan pengguna, termasuk memanggil fungsi push, pop, peek, dan menangani kasus ketika stack kosong
         switch (choice)
         {
+            //case 1 untuk operasi push, meminta pengguna memasukkan nilai yang akan dipush ke stack dan memanggil fungsi push dengan nilai tersebut
+            case 1:
+                cout << "Enter the value to push: ";
+                cin >> value;
+                stack.push(value);
+                break;
             
         }
+        cout << endl;
     }
     return 0;
 };
