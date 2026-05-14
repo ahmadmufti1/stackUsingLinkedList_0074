@@ -53,8 +53,20 @@ class Stack {
 
     //deklarasi fungsi peek
     void peek()
-    {
-        
+    {//membuat fungsi peek untuk melihat nilai elemen teratas dari stack tanpa menghapusnya dengan memeriksa apakah stack kosong terlebih dahulu, jika tidak kosong maka menampilkan nilai dari node teratas
+        if (top == NULL) 
+        {
+            cout << "List is empty" << endl;
+        }
+        else
+        {
+            Node *current = top;
+            while (current != NULL)
+            {
+                cout << current->data << " " << endl;
+                current = current->next;
+            }
+            cout << endl;
+        }
     }
-
 };
