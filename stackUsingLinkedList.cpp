@@ -118,6 +118,16 @@ int main()
                     cout << "Stack is empty. Cannot pop." << endl;
                 }
                 break;
+            //case 3 untuk operasi peek, memeriksa apakah stack kosong terlebih dahulu sebelum memanggil fungsi peek, jika stack kosong maka menampilkan pesan bahwa stack tidak dapat dilihat karena kosong
+            case 3:
+                if(!stack.isEmpty()) 
+                {
+                    stack.peek();
+                } else 
+                {
+                    cout << "Stack is empty. No top value" << endl;
+                }
+                break;
         }
         cout << endl;
     }
