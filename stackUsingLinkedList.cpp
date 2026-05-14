@@ -39,4 +39,10 @@ class Stack {
         return value;
     }
 
+    //deklarasi fungsi pop
+    void pop()
+    {
+        
+    }
+
 };
