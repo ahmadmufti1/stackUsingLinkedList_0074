@@ -83,4 +83,8 @@ int main()
     //membuat objek stack dari class Stack
     Stack stack;
 
+    //membuat variabel untuk menyimpan pilihan menu dan nilai yang akan dipush ke stack
+    int choice = 0;
+    int value;
+
 };
