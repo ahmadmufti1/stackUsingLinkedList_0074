@@ -90,7 +90,14 @@ int main()
     //membuat loop untuk menampilkan menu dan menerima input dari pengguna hingga pengguna memilih untuk keluar
     while (choice != 5)
     {
-        
+        //menapilkan menu pilihan untuk operasi stack
+        cout << "1. Push\n" << endl;
+        cout << "2. Pop\n" << endl;
+        cout << "3. Peek\n" << endl;
+        cout << "4. Exit\n" << endl;
+        cout << "Enter your choice: ";
+        //menerima input pilihan dari pengguna
+        cin >> choice;
+
     }
-    
 };
