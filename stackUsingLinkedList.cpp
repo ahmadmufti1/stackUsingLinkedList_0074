@@ -20,4 +20,14 @@ class Stack {
     //pointer top untuk menunjuk ke node teratas
     Node* top;
 
+    //constructor untuk inisialisasi stack
+    public:
+    Stack()
+    {
+        //inisialisasi top dengan NULL
+        top = NULL;
+    }
+
+    
 };
+
