@@ -80,5 +80,7 @@ class Stack {
 //membuat fungsi utama untuk menjalankan program
 int main()
 {
+    //membuat objek stack dari class Stack
+    Stack stack;
 
 };
