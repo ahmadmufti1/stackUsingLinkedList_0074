@@ -51,6 +51,10 @@ class Stack {
         cout << "Popped value: " << top->data << endl;
     }
 
+    //deklarasi fungsi peek
+    void peek()
+    {
+        
+    }
 
 };
-
