@@ -132,6 +132,7 @@ int main()
             case 4:
                 cout << "Exiting program." << endl;
                 break;
+            //default case untuk menangani input yang tidak valid, menampilkan pesan bahwa pilihan tidak valid dan meminta pengguna untuk mencoba lagi
             default:
                 cout << "Invalid choice. Try again." << endl;
         }
