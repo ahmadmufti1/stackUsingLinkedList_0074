@@ -30,8 +30,13 @@ class Stack {
 
     //deklarsi fungsi push dengan parameter value 
     int push(int value)
-    {
-        
+    {//membuat fungsi push untuk menambahkan elemen baru ke stack dengan membuat node baru dan menghubungkannya ke node sebelumnya dengan mengubah pointer top untuk menunjuk ke node baru tersebut
+        Node* newNode = new Node();
+        newNode->data = value;
+        newNode->next = top;
+        top = newNode;
+        cout << "Push value: " << value << endl;
+        return value;
     }
 
 };
