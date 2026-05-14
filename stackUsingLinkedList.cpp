@@ -76,3 +76,9 @@ class Stack {
         return top == NULL;
     }
 };
+
+//membuat fungsi utama untuk menjalankan program
+int main()
+{
+
+};
