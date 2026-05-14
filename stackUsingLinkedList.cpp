@@ -99,5 +99,11 @@ int main()
         //menerima input pilihan dari pengguna
         cin >> choice;
 
+        //menggunakan switch case dengan untuk mengeksekusi operasi stack berdasarkan pilihan pengguna, termasuk memanggil fungsi push, pop, peek, dan menangani kasus ketika stack kosong
+        switch (choice)
+        {
+            
+        }
     }
+    return 0;
 };
