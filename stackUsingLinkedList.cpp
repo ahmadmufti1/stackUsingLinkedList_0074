@@ -87,4 +87,10 @@ int main()
     int choice = 0;
     int value;
 
+    //membuat loop untuk menampilkan menu dan menerima input dari pengguna hingga pengguna memilih untuk keluar
+    while (choice != 5)
+    {
+        
+    }
+    
 };
