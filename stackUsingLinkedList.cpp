@@ -41,8 +41,16 @@ class Stack {
 
     //deklarasi fungsi pop
     void pop()
-    {
-        
+    {//membuat fungsi pop untuk menghapus elemen teratas dari stack dengan memeriksa apakah stack kosong terlebih dahulu, jika tidak kosong maka menghapus node teratas dan mengubah pointer top untuk menunjuk ke node berikutnya
+        if (isEmpty()) 
+        {
+            cout << "Stack is empty." << endl;
+        }
+        Node* temp = top;
+        top = top->next;
+        cout << "Popped value: " << top->data << endl;
     }
 
+
 };
+
