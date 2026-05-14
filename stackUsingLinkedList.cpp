@@ -72,7 +72,7 @@ class Stack {
 
     //deklarasi fungsi isEmpty dengan tipe data boolean
     bool isEmpty()
-    {
+    {//membuat fungsi isEmpty untuk memeriksa apakah stack kosong dengan memeriksa apakah pointer top bernilai NULL, jika ya maka stack dianggap kosong
         return top == NULL;
     }
 };
