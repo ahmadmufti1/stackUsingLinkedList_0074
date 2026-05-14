@@ -28,6 +28,10 @@ class Stack {
         top = NULL;
     }
 
-    
-};
+    //deklarsi fungsi push dengan parameter value 
+    int push(int value)
+    {
+        
+    }
 
+};
